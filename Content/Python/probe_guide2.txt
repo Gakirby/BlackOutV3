@@ -1,0 +1,8 @@
+editor_property horizontal_alignment 失败: TypeError("TextRenderComponent: Failed to convert type 'int' to property 'HorizontalAlignment' (ByteProperty) for attribute 'horizontal_alignment' on 'TextRenderComponent'\n  TypeError: NativizeProperty: Cannot nativize 'int' as 'HorizontalAlignment' (ByteProperty)")
+editor_property horiz_alignment 失败: Exception("TextRenderComponent: Failed to find property 'horiz_alignment' for attribute 'horiz_alignment' on 'TextRenderComponent'")
+editor_property text_horiz_aligment 失败: Exception("TextRenderComponent: Failed to find property 'text_horiz_aligment' for attribute 'text_horiz_aligment' on 'TextRenderComponent'")
+enums: ControlRigCurveAlignment, HorizTextAligment, HorizontalAlignment, IKRetargetAlignPoleVectorController, IKRetargetAlignPoleVectorOp, IKRetargetAlignPoleVectorOpSettings, InterchangeFrameAlignment, ListItemAlignment, NiagaraSpriteAlignment, PCGAlignPointsAxisReferential, PCGAlignPointsAxisSettings, PCGAlignPointsSettings, PCGAlignPointsSpatialReferential, RetargetAutoAlignMethod, ScrollIntoViewAlignment, ToolMenuSectionAlign, VerticalAlignment, VerticalTextAligment
+yaw=  0 origin=(0.0,-6.0,13.0) extent=(0.0,6.0,13.0)
+yaw= 90 origin=(85.4,-0.0,20.0) extent=(85.4,0.0,20.0)
+yaw=180 origin=(0.0,85.4,20.0) extent=(0.0,85.4,20.0)
+yaw=270 origin=(-85.4,0.0,20.0) extent=(85.4,0.0,20.0)

@@ -1,0 +1,8 @@
+physics recreate methods=['register_as_focal_point_in_physics_replication_lod', 'replicate_using_registered_sub_object_list', 'unregister_as_focal_point_in_physics_replication_lod']
+visibility response=<CollisionResponseType.ECR_BLOCK: 2>
+always before=False
+collision toggled
+always after=True
+mesh=<Object '/Engine/BasicShapes/Cube.Cube' (0x000001AB7C798800) Class 'StaticMesh'>
+mesh error=AttributeError("'StaticMesh' object has no attribute 'get_body_setup'")
+trace after physics=None

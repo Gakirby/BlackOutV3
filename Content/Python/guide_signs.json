@@ -1,0 +1,265 @@
+{
+ "signs": [
+  {
+   "id": "01",
+   "tag": "GATE",
+   "hint": "ENTER THE KEEP",
+   "phase": "intro",
+   "x": 7245.0,
+   "y": 3560.0,
+   "z": 0.0,
+   "yaw": -90.0,
+   "kind": "side",
+   "color": [
+    245,
+    240,
+    225,
+    255
+   ]
+  },
+  {
+   "id": "02",
+   "tag": "YARD",
+   "hint": "EAST DOOR",
+   "phase": "intro",
+   "x": 7493.9,
+   "y": 5098.9,
+   "z": 0.0,
+   "yaw": -133.0,
+   "kind": "side",
+   "color": [
+    245,
+    240,
+    225,
+    255
+   ]
+  },
+  {
+   "id": "03",
+   "tag": "ASCENT",
+   "hint": "RAMP UP  +2m",
+   "phase": "ascent",
+   "x": 10958.5,
+   "y": 6861.9,
+   "z": 0.0,
+   "yaw": -58.3,
+   "kind": "side",
+   "color": [
+    255,
+    178,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "04",
+   "tag": "ARMORY",
+   "hint": "EAST  +5m",
+   "phase": "ascent",
+   "x": 12600.0,
+   "y": 8395.0,
+   "z": 200.0,
+   "yaw": -180.0,
+   "kind": "side",
+   "color": [
+    255,
+    178,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "05",
+   "tag": "GALLERY",
+   "hint": "WEST  +6.5m",
+   "phase": "ascent",
+   "x": 11002.4,
+   "y": 7945.0,
+   "z": 650.0,
+   "yaw": -1.0,
+   "kind": "side",
+   "color": [
+    255,
+    178,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "06",
+   "tag": "BONFIRE",
+   "hint": "RAMP UP  +8.5m",
+   "phase": "ascent",
+   "x": 9929.1,
+   "y": 7803.4,
+   "z": 650.0,
+   "yaw": -88.7,
+   "kind": "side",
+   "color": [
+    255,
+    178,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "07",
+   "tag": "WINCH",
+   "hint": "RAMP UP  +14m",
+   "phase": "ascent",
+   "x": 12371.6,
+   "y": 10587.8,
+   "z": 1100.0,
+   "yaw": -84.9,
+   "kind": "side",
+   "color": [
+    255,
+    178,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "08",
+   "tag": "RETURN",
+   "hint": "STAIRS DOWN",
+   "phase": "return",
+   "x": 7005.0,
+   "y": 10200.0,
+   "z": 1400.0,
+   "yaw": 90.0,
+   "kind": "side",
+   "color": [
+    255,
+    150,
+    110,
+    255
+   ]
+  },
+  {
+   "id": "09",
+   "tag": "WELL",
+   "hint": "DOWN TO -3m",
+   "phase": "under",
+   "x": 4489.2,
+   "y": 6234.5,
+   "z": 0.0,
+   "yaw": -103.7,
+   "kind": "side",
+   "color": [
+    120,
+    200,
+    255,
+    255
+   ]
+  },
+  {
+   "id": "10",
+   "tag": "KEY",
+   "hint": "ARCHIVE -9m",
+   "phase": "under",
+   "x": 6305.4,
+   "y": 4789.2,
+   "z": -900.0,
+   "yaw": 94.3,
+   "kind": "side",
+   "color": [
+    120,
+    200,
+    255,
+    255
+   ]
+  },
+  {
+   "id": "11",
+   "tag": "SERVICE",
+   "hint": "STAIRS UP",
+   "phase": "under",
+   "x": 5313.0,
+   "y": 3909.2,
+   "z": -900.0,
+   "yaw": 51.2,
+   "kind": "side",
+   "color": [
+    120,
+    200,
+    255,
+    255
+   ]
+  },
+  {
+   "id": "12",
+   "tag": "TOWER 2",
+   "hint": "UP TO +14m",
+   "phase": "final",
+   "x": 6704.6,
+   "y": 8154.8,
+   "z": 0.0,
+   "yaw": -69.6,
+   "kind": "side",
+   "color": [
+    255,
+    208,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "13",
+   "tag": "BOSS",
+   "hint": "KEY DOOR",
+   "phase": "final",
+   "x": 10122.0,
+   "y": 13371.8,
+   "z": 1400.0,
+   "yaw": -121.0,
+   "kind": "side",
+   "color": [
+    255,
+    208,
+    96,
+    255
+   ]
+  },
+  {
+   "id": "14",
+   "tag": "RELIC",
+   "hint": "FINISH",
+   "phase": "final",
+   "x": 11015.0,
+   "y": 14920.0,
+   "z": 1400.0,
+   "yaw": -90.0,
+   "kind": "side",
+   "color": [
+    255,
+    208,
+    96,
+    255
+   ]
+  }
+ ],
+ "board": {
+  "title": "GREYCROWN KEEP  -  ROUTE 01 > 14",
+  "lines": [
+   "01-02  ENTRY  /  CROSS BRIDGE",
+   "03-08  ASCENT  /  +2 > +14m",
+   "09-11  KEY  /  DOWN TO -9m",
+   "12-14  BOSS  /  RELIC"
+  ],
+  "x": 7420.0,
+  "y": 1520.0,
+  "z": 0.0,
+  "yaw": -90.0,
+  "bw": 250.0,
+  "bh": 155.0,
+  "bz": 205.0
+ },
+ "size": {
+  "w": 2.2,
+  "h": 0.92,
+  "t": 0.08,
+  "z": 1.95,
+  "post": 1.49
+ }
+}

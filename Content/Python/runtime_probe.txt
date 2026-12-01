@@ -1,0 +1,4 @@
+runtime find-world probe started
+world=<Object '/Game/ThirdPerson/Lvl_Keep.Lvl_Keep' (0x00000216FA44B600) Class 'World'>
+player=<Object '/Game/ThirdPerson/Lvl_Keep.Lvl_Keep:PersistentLevel.BP_ThirdPersonCharacter_C_0' (0x00000216A1C8E600) Class 'BP_ThirdPersonCharacter_C'>
+location=<Struct 'Vector' (0x000002168EEB7350) {x: 7100.000000, y: 1000.000000, z: 137.474587}>

@@ -1,0 +1,7 @@
+yaw0 bounds origin=<Struct 'Vector' (0x000001E003712900) {x: 0.000000, y: -6.000000, z: 13.000000}> extent=<Struct 'Vector' (0x000001E0037128B0) {x: 0.000000, y: 6.000000, z: 13.000000}>
+yaw90 bounds extent=<Struct 'Vector' (0x000001E0037129A0) {x: 120.000008, y: 0.000000, z: 20.000000}>
+TextRender 探测失败: AttributeError("'TextRenderActor' object has no attribute 'destroy'")
+CollisionEnabled 成员: NO_COLLISION, PHYSICS_ONLY, PROBE_ONLY, QUERY_AND_PHYSICS, QUERY_AND_PROBE, QUERY_ONLY, cast, get_display_name, name, static_enum, value
+has set_collision_enabled: True
+has SetCollisionEnabled(Upper): False
+对齐枚举探测失败: AttributeError("module 'unreal' has no attribute 'HorizontalTextAligment'")

@@ -1,0 +1,172 @@
+LogInit: Display: Running engine for game: KeepWhitebox
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogTrace: Display: Control listening on port 1985
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.8-CL-58902052"
+LogCsvProfiler: Display: Metadata set : engineversion="5.8.4-58902052+++UE5+Release-5.8"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.8.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 10 (22H2) [10.0.19045.6456] "
+LogCsvProfiler: Display: Metadata set : cpu="AuthenticAMD|AMD Ryzen 7 4800H with Radeon Graphics"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : compacttset="0"
+LogCsvProfiler: Display: Metadata set : commandline="" E:/unrealProject/KeepWhitebox/KeepWhitebox.uproject -run=pythonscript -script=E:/unrealProject/KeepWhitebox/Content/Python/probe_right_wing.py -nullrhi -nosplash -stdout -unattended""
+LogCsvProfiler: Display: Metadata set : loginid="bf7f08d642f02d338c32b38b80f39f67"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="E:/unrealProject/KeepWhitebox/KeepWhitebox.uproject" -log="E:/unrealProject/KeepWhitebox/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+LogConfig: Display: Loading VulkanPC ini files took 0.08 seconds
+LogConfig: Display: Loading Mac ini files took 0.09 seconds
+LogConfig: Display: Loading Android ini files took 0.09 seconds
+LogConfig: Display: Loading IOS ini files took 0.09 seconds
+LogConfig: Display: Loading Windows ini files took 0.11 seconds
+LogConfig: Display: Loading Unix ini files took 0.11 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.11 seconds
+LogConfig: Display: Loading TVOS ini files took 0.11 seconds
+LogConfig: Display: Loading Linux ini files took 0.12 seconds
+Log file: E:\unrealProject\KeepWhitebox\Saved\Logs\AutoSDKInfo.txt
+##PlatformValidate: Win64 INVALID 10.0.22621.0
+##PlatformValidate: Mac VALID 26.1.1
+##PlatformValidate: IOS VALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS VALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Trace written to file C:\Users\Administrator\AppData\Local\UnrealBuildTool\Trace.uba with size 325b
+LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=310MiB, MaxMemoryAvailable=111791MiB
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+[2026.12.01-03.46.03:548][  0]LogHAL: Display: Platform has ~ 16 GB [16558194688 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.01-03.46.03:575][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.12.01-03.46.03:580][  0]LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.01-03.46.04:088][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : rhiname="Null"
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : gpu=""
+[2026.12.01-03.46.04:935][  0]LogCsvProfiler: Display: Metadata set : gpudriver=""
+[2026.12.01-03.46.04:962][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.12.01-03.46.04:962][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.12.01-03.46.04:962][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.12.01-03.46.04:962][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.12.01-03.46.04:962][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.12.01-03.46.04:962][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+[2026.12.01-03.46.04:962][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+[2026.12.01-03.46.04:964][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.12.01-03.46.04:964][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.12.01-03.46.05:044][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Android'
+[2026.12.01-03.46.05:101][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.12.01-03.46.05:101][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.12.01-03.46.05:154][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Linux'
+[2026.12.01-03.46.05:209][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2026.12.01-03.46.05:209][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacEditor'
+[2026.12.01-03.46.05:209][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2026.12.01-03.46.05:209][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2026.12.01-03.46.05:261][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.12.01-03.46.05:261][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.12.01-03.46.05:316][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.12.01-03.46.05:316][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.12.01-03.46.05:316][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.12.01-03.46.05:316][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.12.01-03.46.05:316][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.12.01-03.46.05:330][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.12.01-03.46.05:776][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1666 MiB)
+[2026.12.01-03.46.05:781][  0]LogZenServiceInstance: Display: Launching zen utility 'E:/UE_5.8/Engine/Binaries/Win64/zen.exe service status'.
+[2026.12.01-03.46.06:894][  0]LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+[2026.12.01-03.46.06:896][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/Administrator/AppData/Local/UnrealEngine/5.8/Saved/Zen/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.12.01-03.46.06:896][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.12.01-03.46.06:897][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.12.01-03.46.06:898][  0]LogZenServiceInstance: Display: Launching executable 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe', working dir 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install', data dir 'C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Data', args '--port 8558 --data-dir C:\Users\Administrator\AppData\Local\UnrealEngine\Common\Zen\Data --http asio --gc-cache-duration-seconds 1209600 --gc-interval-seconds 21600 --gc-low-diskspace-threshold 2147483648 --cache-bucket-limit-overwrites --quiet --restrict-content-types --allow-external-oidctoken-exe=false --plugins-config "C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugins_v1.json" --security-config-path "C:/Users/Administrator/AppData/Local/UnrealEngine/Common/Zen/Install/security-config.json" --owner-pid 36284  --child-id Zen_36284_Startup'
+[2026.12.01-03.46.09:284][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.12.01-03.46.09:287][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+[2026.12.01-03.46.09:324][  0]LogDerivedDataCache: Display: C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.03ms. RandomReadSpeed=159.31MBs, RandomWriteSpeed=30.89MBs. Assigned SpeedClass 'Local'
+[2026.12.01-03.46.09:328][  0]LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+[2026.12.01-03.46.09:328][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.12.01-03.46.09:328][  0]LogShaderCompilers: Display: Using 13 local workers for shader compilation
+[2026.12.01-03.46.09:329][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../unrealProject/KeepWhitebox/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.12.01-03.46.09:329][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.01-03.46.10:922][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.12.01-03.46.11:310][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.12.01-03.46.11:310][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.12.01-03.46.11:396][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.12.01-03.46.11:400][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.01-03.46.11:439][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2026.12.01-03.46.11:439][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.12.01-03.46.11:439][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.12.01-03.46.11:481][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.12.01-03.46.11:482][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.12.01-03.46.11:482][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.12.01-03.46.11:482][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.12.01-03.46.11:780][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../unrealProject/KeepWhitebox/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.12.01-03.46.11:780][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.12.01-03.46.11:780][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.12.01-03.46.11:780][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.12.01-03.46.11:942][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.12.01-03.46.11:945][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 2.594 ms
+[2026.12.01-03.46.12:283][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.12.01-03.46.12:287][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.12.01-03.46.13:106][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.01-03.46.13:106][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.01-03.46.13:617][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.12.01-03.46.14:122][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+[2026.12.01-03.46.14:122][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.01-03.46.14:123][  0]LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+[2026.12.01-03.46.14:123][  0]LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+[2026.12.01-03.46.14:223][  0]LogAssetRegistry: Display: Asset registry cache read as 122.2 MiB from ../../../../unrealProject/KeepWhitebox/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_9FC4B6B247C91008DB4E1FBEEB145F04.bin (memory-mapped=yes)
+[2026.12.01-03.46.14:223][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.102s loading caches from ../../../../unrealProject/KeepWhitebox/Intermediate/CachedAssetRegistry.
+[2026.12.01-03.46.14:263][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.12.01-03.46.14:366][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.12.01-03.46.14:778][  0]LogCsvProfiler: Display: Metadata set : raytracing="0"
+[2026.12.01-03.46.15:060][  0]LogPython: Display: 正在运行启动脚本E:/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py…… started...
+[2026.12.01-03.46.15:085][  0]LogPython: Display: 正在运行启动脚本E:/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py…… took 24.853 ms
+[2026.12.01-03.46.15:086][  0]LogPython: Display: 正在运行启动脚本E:/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py…… started...
+[2026.12.01-03.46.15:124][  0]LogPython: Display: 正在运行启动脚本E:/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py…… took 38.443 ms (total: 63.297 ms)
+[2026.12.01-03.46.15:125][  0]LogPythonScriptCommandlet: Display: Running Python script: E:/unrealProject/KeepWhitebox/Content/Python/probe_right_wing.py
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: === Critical error: ===
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: 
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: Fatal error!
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: 
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x0000000000002648
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: 
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe280c810d UnrealEditor-LevelEditor.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe50e97b2c UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe512119b2 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc97c5873 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc9813e5a UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc9815a5c UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc9729407 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe1bba1263 python311.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe1bba48df python311.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe1bba60b2 python311.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe1bc056bf python311.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffe1bc070bf python311.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc97afa58 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc97dbe90 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc97b0068 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffdc97c8a50 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f2723b UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f1c289 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f1c5ba UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f212d6 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f35cf4 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ff7a4f38422 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: [Callstack] 0x00007ffea7dc7374 kernel32.dll!UnknownFunction []
+[2026.12.01-03.46.18:079][  0]LogWindows: Error: 
