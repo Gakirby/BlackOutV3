@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灰冠庄园 V3.2 · 实际跑图验证与 14 步流程导视</title>
+<style>
+:root{--paper:#f3f0e9;--card:#fffdf8;--ink:#292723;--muted:#746e64;--line:#d9d2c6;--red:#a44335;--gold:#ad7843;--blue:#49667b;--green:#3e6b55}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.85 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}.wrap{max-width:1040px;margin:auto;padding:54px 42px 80px}header{border-top:5px solid var(--ink);border-bottom:1px solid var(--ink);padding:26px 0 30px}.kicker{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.2em}h1{font-family:Georgia,"Songti SC",serif;font-size:42px;line-height:1.2;margin:12px 0}h2{font-family:Georgia,"Songti SC",serif;font-size:25px;margin:52px 0 18px;padding-top:20px;border-top:1px solid var(--line)}h2 small{display:block;font:700 10px/1.5 system-ui;letter-spacing:.2em;color:var(--red);margin-bottom:6px}h3{font-size:17px;margin:26px 0 10px}.sub{color:var(--muted);font-size:16px;margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:28px 0}.stat{background:var(--card);padding:18px}.stat b{display:block;font-size:25px;line-height:1.2}.stat span{font-size:12px;color:var(--muted)}.banner{background:#292723;color:#fffdf8;padding:20px 24px;margin:26px 0}.banner b{color:#edc68e}.box{background:var(--card);border:1px solid var(--line);padding:20px 24px;margin:20px 0}.box.accent{border-left:4px solid var(--red)}.box p:last-child{margin-bottom:0}p{margin:0 0 14px}ul{margin:8px 0 16px;padding-left:22px}li{margin:6px 0}table{width:100%;border-collapse:collapse;margin:16px 0 26px;font-size:13.5px}th{text-align:left;color:var(--muted);font-size:11px;letter-spacing:.08em;border-bottom:2px solid var(--ink);padding:9px 10px}td{border-bottom:1px solid var(--line);padding:11px 10px;vertical-align:top;line-height:1.65}td:first-child{font-weight:650}.tag{display:inline-block;padding:1px 7px;border:1px solid var(--line);font-size:11px;color:var(--muted);white-space:nowrap}.fig{margin:22px 0 8px;padding:12px;background:#fff;border:1px solid var(--line)}.fig img{display:block;width:100%;height:auto}.fig.under{max-width:760px;margin-left:auto;margin-right:auto}.cap{font-size:12px;color:var(--muted);margin:8px 0 24px}.route{font-size:14px;line-height:1.9}.route b{color:var(--red)}code{font:12.5px Consolas,monospace;background:#e9e4da;padding:2px 5px;border-radius:2px;word-break:break-all}.ok{color:var(--green);font-weight:700}.warn{color:var(--gold);font-weight:700}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mini{background:var(--card);border:1px solid var(--line);padding:18px 20px}.mini h3{margin-top:0}.footer{margin-top:56px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12px}@media(max-width:720px){.wrap{padding:30px 20px}.stats,.grid2{grid-template-columns:1fr 1fr}h1{font-size:32px}table{font-size:12px}}@media print{body{background:#fff}.wrap{max-width:none;padding:20px}.box,.mini,.fig{break-inside:avoid}h2{break-after:avoid}}
+</style>
+</head>
+<body><main class="wrap">
+<header>
+<div class="kicker">SOULS-LIKE TEACHING LEVEL · WHITEBOX V3</div>
+<h1>灰冠庄园 · 双枢纽版 V3.2</h1>
+<p class="sub">150 × 150 m 全围合城堡｜真实角色完整跑图 × 14 步流程导视 × 远端圣坛 POI</p>
+<div class="stats">
+<div class="stat"><b>925</b><span>白盒基本体</span></div>
+<div class="stat"><b>24</b><span>空间与动线节点</span></div>
+<div class="stat"><b>+14 / −9 m</b><span>地上 / 地下主标高</span></div>
+<div class="stat"><b>98 + 121</b><span>UE 校验 + 完整实跑目标</span></div>
+</div>
+</header>
+
+<div class="banner"><b>直接试玩：</b>关闭其他 UE 编辑器，双击 <code style="background:#45413a;color:#fff">E:/unrealProject/KeepWhitebox/KeepWhitebox.uproject</code>。工程会自动进入 <b>Lvl_Keep</b>，点击 Play 即可。无需 Visual Studio，无需编译 C++。</div>
+<div class="box accent"><b>V3.2 针对截图右翼重做：</b>R1–R8 主路线改为 3.6 m 宽实体缓坡；移除压住空间的整块基座与整片屋顶，南侧平台改为非行走坡屋顶建筑；门洞、坡道和落脚平台对齐。实际角色测试还移开了 R5 主转角篝火，并压回 L2 / L4 露出地面的 50 cm 地下墙顶。最终从出生点到圣坛的 121 个路线目标全部由真实 CharacterMovement 到达，不是单点估算。</div>
+
+<h2><small>01 / DESIGN GOAL</small>这版解决的不是“填满”，而是“每次出门都有下文”</h2>
+<p>V3 不使用一张铺满 150 × 150 m 的可行走地板。场地边缘、路径背面和建筑之间不可用的区域，由岩壁、实心塔基与废墟体块封死；保留下来的广场和货运院都承担战斗、观察或导航功能。</p>
+<div class="grid2">
+<div class="mini"><h3>右翼：同一个货运院，走两遍</h3><p>玩家先在 0 m 穿过货箱与掩体，再升至 +5 m 射手高台、+6.5 m 环廊，从上方重新阅读刚才的战场。高度变化不是换一张地图，而是不断回看同一空间。</p></div>
+<div class="mini"><h3>左翼：同一口提升井，看三次</h3><p>0 m 库口看见井洞，−3 m 环廊沿井边俯视，−9 m 终于抵达井底。竖向地标始终存在，玩家能理解自己下降了多远、下一步通往哪里。</p></div>
+</div>
+<div class="box accent"><b>空间原则：</b>可走区域之外不做“旷野”；可见但不可达的区域也必须成为立面、废墟、远景或后续路线，而不是一张空平面。</div>
+
+<h2><small>02 / ABOVE GROUND</small>地上总平面与双程动线</h2>
+<div class="fig"><img src="keep_plan_above.svg" alt="灰冠庄园V3地上分层平面图"></div>
+<p class="cap">红线为首程：绕货运院上升至议事厅，再经返程塔回前庭；橙虚线为取得钥匙后的第二程：快速回山顶，进入 Boss 房。</p>
+<table>
+<tr><th style="width:120px">段落</th><th style="width:300px">空间顺序</th><th>玩法与节奏</th></tr>
+<tr><td>A · 引入</td><td>看守木屋 → 断桥 → 旧堡门楼</td><td>暗屋出门见光；中央 1.8 m 残梁保证主路线无需精确跳跃，两侧缺口仍可用于跳跃练习；坠入沟底可走回身梯。</td></tr>
+<tr><td>B · 枢纽建立</td><td>前庭广场</td><td>篝火、断墙、掩体组成安全教学场；广场三个门洞分别预告右翼、地下和返程塔。</td></tr>
+<tr><td>C · 右翼旋升</td><td>货运院 0 → 军械廊 +2 → 射手高台 +5 → 环廊 +6.5</td><td>先身处战场，再取得俯视优势；环廊与底层入口廊上下叠合，缩短无效位移。</td></tr>
+<tr><td>D · 组合复习</td><td>篝火房 +8.5 → 窑炉院 → 卫队长高台 +11 → 绞盘房 +14</td><td>安全补给后进入组合战；窑柱拆视线，精英场绕柱，绞盘提供首程目标。</td></tr>
+<tr><td>E · 首次登顶</td><td>山顶议事厅 → 返程塔 → 前庭</td><td>Boss 门暂时不可通过，玩家转向返程塔；长上升被折算成短下行，回到熟悉枢纽。</td></tr>
+<tr><td>F · 地下环游</td><td>库口 → 提升井各层 → 档案库取钥匙 → 服务梯 → 前庭</td><td>暖光转冷光，空间由开阔转压迫；军械库为可选支路，主线始终围绕井口定位。</td></tr>
+<tr><td>G · 第二程</td><td>返程塔 → 议事厅 → 钥匙门 → Boss 房 → 出口</td><td>复用已解锁捷径，避免重复整张地图；双排柱 Boss 场作为最终综合考试。</td></tr>
+</table>
+
+<h2><small>03 / UNDERGROUND</small>地下不是附属走廊，而是钥匙闭环</h2>
+<div class="fig under"><img src="keep_plan_under.svg" alt="灰冠庄园V3地下分层平面图"></div>
+<p class="cap">真实地板体块绘制的地下平面：井口保持镂空；紫虚线为可选军械库支路。</p>
+<div class="route box"><b>库口 0 m</b> → 西梯 → <b>上层环廊 −3 m</b> → 转运弯廊 −6 m → 蓝色陷阱侧殿 −9 m → <b>同一提升井底</b> → 绞盘暗门 → <b>档案库取钥匙</b> → 服务梯折返 → 单向门回前庭。</div>
+<p>地下段的教学重点是“记住空间关系”：玩家不是沿一条没有参照物的隧道前进，而是反复看到井壁、井栏和井底。暗门把首程绞盘与地下钥匙连接起来，服务梯再把最深处折叠回初始广场。</p>
+
+<h2><small>04 / GATES & REWARDS</small>三类门锁，四处关键门位</h2>
+<table>
+<tr><th>门位</th><th>类型</th><th>前置条件</th><th>关卡作用</th></tr>
+<tr><td>R8 绞盘 → 井底暗门</td><td><span class="tag">机关门</span></td><td>完成右翼旋升并操作绞盘</td><td>让首程爬升影响后续地下路线，而非只开一扇身边的门。</td></tr>
+<tr><td>议事厅 → Boss 房</td><td><span class="tag">钥匙门</span></td><td>地下档案库取得钥匙</td><td>把“首次登顶”和“最终 Boss”拆成两次有目标的登塔。</td></tr>
+<tr><td>返程塔 → 前庭北门</td><td><span class="tag">单向捷径</span></td><td>从山顶侧首次解锁</td><td>建立前庭与议事厅之间的快速连接，支撑第二程。</td></tr>
+<tr><td>服务梯巷 → 前庭西门</td><td><span class="tag">单向捷径</span></td><td>完成地下环游，从内侧开启</td><td>把 −9 m 长回路的终点折叠回安全枢纽。</td></tr>
+</table>
+<p class="warn">白盒边界：目前门洞均保持开放，便于跑通几何；门锁、钥匙拾取、绞盘交互、篝火、敌人、Boss 行为和圣物拾取尚未接入 Blueprint。</p>
+
+<h2><small>04B / FINAL POI</small>最远端目标：灰冠圣坛与圣物奖励</h2>
+<div class="grid2">
+<div class="mini"><h3>全程可见的目标</h3><p>最终 POI 位于 Boss 房之后、Y=149.3 m 的最北端平台。双尖塔、41 m 高天际线与中央远冠信标构成远端轮廓；前庭导视使用同一“RELIC”名称，让玩家从一开始就知道为何向上、为何下井取钥匙。</p></div>
+<div class="mini"><h3>重重关卡后的对应奖励</h3><p>奖励为“灰冠圣物”，定位为教学关通关凭证，并可在玩法阶段绑定永久最大生命强化或真结局开关。玩家必须完成右翼登顶、绞盘、地下钥匙、第二程返塔和 Boss 场，才能抵达圣坛。</p></div>
+</div>
+<p>圣坛基座前的互动接近点已通过连续通行检查；场内另有 <b>GREYCROWN RELIC</b> 文字和双光源标识。当前交付的是奖励几何与目标占位，圣物拾取及数值奖励 Blueprint 尚未接入。</p>
+
+<h2><small>04C / ROUTE GUIDE</small>场内 01–14 连续编号：跑图流程提示</h2>
+<p>关键门洞、坡道起点与转弯处均有 TextRender 导视，文字不参与碰撞。下表是场内英文编号的中文对照；按编号前进即可完成当前主路线。</p>
+<table>
+<tr><th>编号</th><th>场内提示</th><th>玩家要做的事</th></tr>
+<tr><td>01</td><td>GATE</td><td>离开看守木屋，沿中央残梁过桥，穿旧堡门楼进入前庭。</td></tr>
+<tr><td>02</td><td>ASCENT</td><td>进入前庭东门，穿过入口廊到货运院。</td></tr>
+<tr><td>03</td><td>UP</td><td>绕开货箱，上货运院北侧宽坡道，抵达 +2 m 军械廊。</td></tr>
+<tr><td>04</td><td>EAST</td><td>穿军械廊东门，沿宽坡道上至 +5 m 射手高台。</td></tr>
+<tr><td>05</td><td>GALLERY</td><td>向北转到短坡道，上至 +6.5 m 环廊，再向西回货运院上方。</td></tr>
+<tr><td>06</td><td>UPPER KEEP / EAST</td><td>上至篝火房，穿窑炉院东门，经卫队台上至 +11 m。</td></tr>
+<tr><td>07</td><td>WINCH</td><td>沿卫队台北侧坡道到 +14 m 绞盘房，接近绞盘目标。</td></tr>
+<tr><td>08</td><td>RETURN TOWER</td><td>向西进入议事厅，从南门和连廊进入返程塔，下塔回前庭。</td></tr>
+<tr><td>09</td><td>KEY: DOWN / DOWN</td><td>进入前庭西门，绕井栏到库口下梯，沿地下环廊下降至 −9 m。</td></tr>
+<tr><td>10</td><td>KEY</td><td>经井底暗门进入档案库，绕书架到南侧钥匙台。</td></tr>
+<tr><td>11</td><td>SERVICE EXIT</td><td>从档案库南门进入服务梯，两跑上行到 0 m，经小巷单向门回前庭。</td></tr>
+<tr><td>12</td><td>RETURN TOWER</td><td>走前庭北门，第二次登返程塔，快速回到 +14 m 议事厅。</td></tr>
+<tr><td>13</td><td>BOSS</td><td>穿议事厅北侧钥匙门，通过双排柱 Boss 场。</td></tr>
+<tr><td>14</td><td>RELIC</td><td>穿 Boss 北门，到地图最北端灰冠圣坛，接近圣物奖励。</td></tr>
+</table>
+
+<h2><small>05 / CASTLE LANGUAGE</small>参考图造型已转为可编辑基本体</h2>
+<table>
+<tr><th>造型元素</th><th>落地方式</th><th>导航作用</th></tr>
+<tr><td>圆塔群与多重尖顶</td><td>UE 自带 Cylinder / Cone，无外部美术资源；新增三段收分塔、竖向鳍板与圣坛双塔，形成近景入口—中景卫队台—远端圣城三级轮廓。</td><td>桥头与前庭均可识别远端高塔；最终圣坛成为全程视觉终点。</td></tr>
+<tr><td>双拱廊桥与广场拒马</td><td>入口桥底补充桥墩、侧拱和既有回身侧梯；拒马只布置在前庭两个封闭角落。</td><td>融合新参考的立面层次，同时中央主动线保持无碰撞阻挡。</td></tr>
+<tr><td>城墙雉堞</td><td>前庭、货运院、射手高台顶缘按 1.6 m 节奏布置垛块。</td><td>强化城堡轮廓，避免只有一圈平板墙。</td></tr>
+<tr><td>大拱门套</td><td>门楼南北、Boss 钥匙门、返程塔、库口使用凸出门柱与三级收分过梁。</td><td>关键门洞与普通墙洞在远处即可区分；不侵占通行净宽。</td></tr>
+<tr><td>坡屋顶与断墙</td><td>看守木屋与 R3 南侧非行走建筑使用双坡旋转板；西翼不可达废墟布置高低断墙。</td><td>把截图里的大平台改为明确建筑体；保留城堡层次，但不制造误导性的可走空地。</td></tr>
+</table>
+
+<h2><small>06 / SCALE & LIGHT</small>第三人称尺度与布光基线</h2>
+<table>
+<tr><th>项目</th><th>当前数值 / 做法</th><th>目的</th></tr>
+<tr><td>场地与包络</td><td>X / Y 均为 0–150 m；整体 Z −9.4–41.0 m</td><td>严格控制在 150 × 150 m 场地内，远端尖塔与信标成为最高点。</td></tr>
+<tr><td>主要标高</td><td>0、+2、+5、+6.5、+8.5、+11、+14；地下 −3、−6、−9 m</td><td>以短梯段和回折持续改变视角，不用大而空的台地。</td></tr>
+<tr><td>坡道与楼梯</td><td>右翼六道主坡道宽 3.6 m，坡度约 17.4°–25.1°；其他楼梯目标踢面约 0.175 m；主门宽 3–5 m</td><td>低于角色约 44.8° 可走坡度上限；坡道与门洞同轴，并保留完整转向平台。</td></tr>
+<tr><td>Boss 房</td><td>48 × 16 m，7 m 高，双排柱</td><td>保留侧向绕柱与长距离拉扯空间。</td></tr>
+<tr><td>光照</td><td>暖色太阳与室内火光；地下逐步减弱；陷阱侧殿使用冷蓝光</td><td>安全、危险与深度通过色温区分；山顶和井口兼作视觉锚点。</td></tr>
+</table>
+
+<h2><small>07 / VERIFIED DELIVERY</small>工程状态与可复现文件</h2>
+<div class="box"><span class="ok">UE 5.8.4 实测：98 / 98 项结构校验通过；123 / 123 段连续路线通过；0 error / 0 warning。</span><br><b>并且用真实第三人称角色在运行模式（-game）里实际走完了三段路线：</b>右翼往返 64 点、地下钥匙闭环 44 点、出生点→圣坛完整主线 121 点，全部到达，脚底高度均正确。这不是射线近似，而是 CharacterMovement 的实际移动。<br>验证包含出生朝向、安全残梁、全部梯井净空、返程塔双向通行、地下支路、钥匙与奖励接近点、外圈岩体。关卡文件已核对落盘；925 个体块全部生成，场地 X / Y 无越界。</div>
+<table>
+<tr><th style="width:390px">文件</th><th>作用</th></tr>
+<tr><td><code>KeepWhitebox/KeepWhitebox.uproject</code></td><td>纯 Blueprint / 资源工程入口；默认地图为 <code>Lvl_Keep</code>。</td></tr>
+<tr><td><code>KeepWhitebox/Content/ThirdPerson/Lvl_Keep.umap</code></td><td>最终 UE 关卡：925 体块、33 个灯光 / 环境 actor、1 个 PlayerStart、8 个无碰撞导视 / POI 文字。</td></tr>
+<tr><td><code>Tools/keep_layout.py</code></td><td>几何唯一真值：房间、墙体、门洞、楼梯、塔、尖顶与装饰。</td></tr>
+<tr><td><code>KeepWhitebox/Content/Python/build_keep.py</code></td><td>UE 内生成器；重建体块、灯光、出生点并保存。</td></tr>
+<tr><td><code>KeepWhitebox/Content/Python/verify_keep.py</code></td><td>88 项关卡内结构与净空复检。</td></tr>
+<tr><td><code>Tools/keep_route_check.py</code></td><td>122 段连续角色尺寸路线审计；每次改户型后必须重新运行。</td></tr>
+<tr><td><code>Tools/keep_plan.py</code></td><td>生成地上 / 地下两张 SVG 分层图。</td></tr>
+</table>
+<p><b>修改后重建：</b>先关闭正在打开 KeepWhitebox 的编辑器，运行 <code>Tools/keep_layout.py</code> 导出数据，再执行 <code>build_keep.py</code>；随后依次运行 <code>verify_keep.py</code> 与 <code>Tools/keep_route_check.py</code>。保存是否成功必须同时检查 <code>.umap</code> 修改时间，不能只看脚本返回值。</p>
+
+<h2><small>08 / PLAYTEST</small>建议的试玩检查顺序</h2>
+<ol>
+<li>从出生木屋直走，经中央残梁通过断桥；再主动跳入两侧沟底一次，验证回身梯。</li>
+<li>在前庭分别辨认东翼入口、西翼库口和返程塔，不依赖平面图建立方向感。</li>
+<li>完成右翼上升时，回看货运院，确认 +5 / +6.5 m 都能读懂 0 m 战场。</li>
+<li>沿地下路线检查 −3 / −9 m 对同一井口的视线，再走军械库支路。</li>
+<li>从服务梯回前庭后，经返程塔快速回到 Boss 门，感受捷径是否真正减少重复路程。</li>
+</ol>
+<div class="footer">灰冠庄园 V3.2 · 独立工程 KeepWhitebox · 925 体块 · 88 项 UE 校验 + 122 段连续路线通过；战斗、门锁与奖励拾取逻辑属于下一阶段。</div>
+</main></body></html>
