@@ -72,3 +72,9 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# ---- 项目自定义忽略（2026-12-02）----
+*.log
+__pycache__/
+*.pyc
+Blackout_Castle/
